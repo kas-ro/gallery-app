@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Galerie avec Lightbox</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <h1>🖼️ Galerie de mes animés préférés</h1>
+      <p class="subtitle">Clique sur une image pour l'agrandir.</p>
+    </header>
+
+    <section class="grid">
+      <figure class="item"><img src="/images/animes/9.jpg" alt="Image 1" data-index="0" /></figure>
+      <figure class="item"><img src="/images/animes/10.jpg" alt="Image 2" data-index="1" /></figure>
+      <figure class="item"><img src="/images/animes/11.jpg" alt="Image 3" data-index="2" /></figure>
+      <figure class="item"><img src="/images/animes/12.jpg" alt="Image 4" data-index="3" /></figure>
+      <figure class="item"><img src="/images/animes/13.jpg" alt="Image 5" data-index="4" /></figure>
+      <figure class="item"><img src="/images/animes/14.jpg" alt="Image 6" data-index="5" /></figure>
+      <figure class="item"><img src="/images/animes/15.jpg" alt="Image 7" data-index="6" /></figure>
+      <figure class="item"><img src="/images/animes/16.jpg" alt="Image 8" data-index="7" /></figure>
+      <figure class="item"><img src="/images/animes/17.jpg" alt="Image 9" data-index="8" /></figure>
+      <figure class="item"><img src="/images/animes/18.jpg" alt="Image 9" data-index="8" /></figure>
+      <figure class="item"><img src="/images/animes/19.jpg" alt="Image 9" data-index="8" /></figure>
+      <figure class="item"><img src="/images/animes/20.jpg" alt="Image 9" data-index="8" /></figure>
+      <!-- <figure class="item"><img src="/images/animes/21.jpg" alt="Image 9" data-index="8" /></figure> -->
+    </section>
+  </main>
+
+  <div id="lightbox" class="lightbox hidden" role="dialog" aria-modal="true">
+    <button class="close" aria-label="Fermer">&times;</button>
+    <button class="nav prev" aria-label="Précédent">&#10094;</button>
+    <img id="lb-img" alt="Agrandissement" />
+    <button class="nav next" aria-label="Suivant">&#10095;</button>
+  </div>
+
+  <footer class="footer">
+    <small>Lightbox minimale en vanilla JS • Accessible (Esc pour fermer).</small>
+  </footer>
+
+  <script>
+    window.__IMAGES__ = [
+      "/images/animes/9.jpg", "/images/animes/10.jpg", "/images/animes/11.jpg",
+      "/images/animes/12.jpg", "/images/animes/13.jpg", "/images/animes/14.jpg", 
+      "/images/animes/15.jpg", "/images/animes/16.jpg", "/images/animes/17.jpg",
+      "/images/animes/18.jpg", "/images/animes/19.jpg", "/images/animes/20.jpg",
+    ];
+  </script>
+  <script src="./script.js"></script>
+</body>
+</html>
